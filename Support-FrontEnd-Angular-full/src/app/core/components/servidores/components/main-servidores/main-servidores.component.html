@@ -1,0 +1,13 @@
+<div>
+  <nav>
+      <ul>
+
+        fabricante = servidor
+          <li *ngFor="let menu of lista let indice = index">
+            {{fabricantes[indice]}} =
+              <a routerLink="/{{menu}}"
+                  routerLinkActive="active">{{menu}}</a>
+          </li>
+      </ul>
+  </nav>
+</div>
