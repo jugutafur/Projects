@@ -1,0 +1,16 @@
+-- Usuarios
+
+create table if not exists Usuarios(
+    id SERIAL NOT NULL,
+    nombre varchar(100) NOT NULL,
+    identificacion varchar(100) NOT NULL,
+    correo varchar(100) NOT NULL,
+    clave varchar(100) NOT NULL,
+    primary key("id")
+)
+
+INSERT INTO marvelusuarios VALUES
+(1, 'juan tafur', '1065874658', 'juantalopez@gmail.com',1234),
+(2, 'carlos guitierrez', '1032478968', 'carlosguitierrez@gmail.com',9876);
+
+select * from marvelUsuarios

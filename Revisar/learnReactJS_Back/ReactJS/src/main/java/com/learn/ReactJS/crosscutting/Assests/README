@@ -1,0 +1,27 @@
+(1)
+
+in the file Config >SwaggerConfig, contain theBean that workSwagger
+ypu can use the next options by see documentation controllers
+
+//URL ={host}:{puerto}/{contexto}/swagger-ui/index.html
+//URL ={host}:{puerto}/{contexto}/swagger-ui.html
+//URL =localhost:8091/reactJs/api/swagger-ui.html
+
+*******************************************************************************************
+(2)
+by to run jar first you need, create the jar in Gradle > build > bootJar
+
+create the file.jar in the carpet build > libs ReactJs-1.0.jar
+
+java -jar nameProject-version.jar
+java -jar reactJs-1.0.jar
+
+additional properties
+
+* -Xmx2018m                         //Assigned memory by to run app.
+* -Dspring.profiles.active=pdn      //Indicated profile by to run app.
+* -Dserver.port=88                  //Indicated port by to run app.
+
+*******************************************************************************************
+(3)
+jdbc:postgresql://<host>:<port>/<dbname>?user=<username>&password=<password>
